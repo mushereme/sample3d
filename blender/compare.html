@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>building.glb vs procedural building</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #aab; font: 13px/1.4 system-ui, sans-serif; }
+  canvas { display: block; }
+  #divider { position: fixed; top: 0; bottom: 0; width: 3px; margin-left: -1px; background: #fff; box-shadow: 0 0 6px #0008; cursor: ew-resize; }
+  #divider::after { content: '⇆'; position: absolute; top: 50%; left: -14px; width: 31px; height: 31px; margin-top: -15px; border-radius: 50%; background: #fff; color: #333; text-align: center; line-height: 31px; font-size: 18px; box-shadow: 0 1px 6px #0008; }
+  .tag { position: fixed; top: 12px; padding: 5px 10px; border-radius: 6px; background: #000a; color: #fff; pointer-events: none; }
+  #tagL { left: 12px; } #tagR { right: 12px; }
+  #hud { position: fixed; left: 12px; bottom: 12px; padding: 8px 12px; border-radius: 8px; background: #000b; color: #fff; white-space: pre; font: 12px/1.5 ui-monospace, Menlo, monospace; }
+  #hud b { color: #ffd479; }
+</style>
+</head>
+<body>
+<div id="divider"></div>
+<div class="tag" id="tagL">PROCEDURAL — src/building.js</div>
+<div class="tag" id="tagR">BLENDER — building.glb</div>
+<div id="hud">loading…</div>
+<script type="module" src="./compare.js"></script>
+</body>
+</html>
